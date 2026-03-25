@@ -642,7 +642,7 @@ document.getElementById("btn-extract-report").addEventListener("click", async ()
   logA("\n>>> Done. Click 'Post to API' to send data. <<<");
 });
 
-
+// test
 // ═══════════════════════════════════════════════════════════
 //  BUTTON: POST TO API
 // ═══════════════════════════════════════════════════════════
