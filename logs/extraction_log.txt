@@ -1,0 +1,127 @@
+
+================================================================================
+EXTRACTION SESSION: 2026-03-20 11:34:30
+================================================================================
+
+CREDIT SCORE: 684
+CREDIT USAGE: 
+
+PERSONAL INFORMATION:
+  Name: 
+  Year of Birth: N/A
+  Contact Information:
+
+HARD INQUIRIES (0):
+
+COLLECTIONS (0):
+
+OPEN ACCOUNTS (0):
+
+CLOSED ACCOUNTS (0):
+
+WHAT'S CHANGED (0):
+
+================================================================================
+
+
+================================================================================
+EXTRACTION SESSION: 2026-03-20 11:34:59
+================================================================================
+
+CREDIT SCORE: 
+CREDIT USAGE: 
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: N/A
+  Contact Information:
+    - Address: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - Address: 256 BEECH ST POTTSTOWN, PA 19464-5557
+
+HARD INQUIRIES (7):
+  - CREDIT ONE BANK NA (Mar 13, 2026)
+  - SEEN FINANCE/CCB (Mar 01, 2026)
+  - You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. ()
+  - SEEN FINANCE/CCB (Nov 30, 2025)
+  - CREDIT ONE BANK NA (Oct 1, 2025)
+  - FINGERHUT/WEBBANK (Feb 19, 2025)
+  - DT CREDIT (Jan 24, 2025)
+
+COLLECTIONS (0):
+
+OPEN ACCOUNTS (2):
+  - CREDIT ONE BANK NA | $275 | 
+  - SEEN FINANCE/CCB | $0 | 
+
+CLOSED ACCOUNTS (9):
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+
+WHAT'S CHANGED (6):
+  - What is a credit report?: 
+  - What is included in a credit report?: 
+  - What is not included in a credit report?: 
+  - Where does the information in your credit reports come from?: 
+  - Will checking your credit reports hurt your credit score?: 
+  - When is your Experian credit report updated?: 
+
+================================================================================
+
+
+================================================================================
+EXTRACTION SESSION: 2026-03-20 11:35:17
+================================================================================
+
+CREDIT SCORE: 
+CREDIT USAGE: 
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: N/A
+  Contact Information:
+    - Address: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - Address: 256 BEECH ST POTTSTOWN, PA 19464-5557
+
+HARD INQUIRIES (7):
+  - CREDIT ONE BANK NA (Mar 13, 2026)
+  - SEEN FINANCE/CCB (Mar 01, 2026)
+  - You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. ()
+  - SEEN FINANCE/CCB (Nov 30, 2025)
+  - CREDIT ONE BANK NA (Oct 1, 2025)
+  - FINGERHUT/WEBBANK (Feb 19, 2025)
+  - DT CREDIT (Jan 24, 2025)
+
+COLLECTIONS (0):
+
+OPEN ACCOUNTS (2):
+  - CREDIT ONE BANK NA | $275 | 
+  - SEEN FINANCE/CCB | $0 | 
+
+CLOSED ACCOUNTS (9):
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+  - Unknown (Closed) | N/A | Closed
+
+WHAT'S CHANGED (6):
+  - What is a credit report?: 
+  - What is included in a credit report?: 
+  - What is not included in a credit report?: 
+  - Where does the information in your credit reports come from?: 
+  - Will checking your credit reports hurt your credit score?: 
+  - When is your Experian credit report updated?: 
+
+================================================================================
+

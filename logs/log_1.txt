@@ -1,0 +1,850 @@
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 11:40:50 ***
+********************************************************************************
+
+CREDIT SCORE: 
+CREDIT USAGE: 
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: N/A
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 11:47:45 ***
+********************************************************************************
+
+CREDIT SCORE: 
+CREDIT USAGE: 
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: N/A
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 11:54:24 ***
+********************************************************************************
+
+CREDIT SCORE: 684
+CREDIT USAGE: 42%
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: N/A
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 11:57:00 ***
+********************************************************************************
+
+CREDIT SCORE: 684
+CREDIT USAGE: 42%
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: N/A
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 12:39:03 ***
+********************************************************************************
+
+CREDIT SCORE: 
+CREDIT USAGE: 
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: 
+  Year of Birth: 
+  Contact Information:
+----------------------------------------
+
+HARD INQUIRIES (Total: 0):
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 0):
+
+CLOSED ACCOUNTS (Total: 0):
+----------------------------------------
+
+WHAT'S CHANGED (Total: 0):
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 12:58:15 ***
+********************************************************************************
+
+CREDIT SCORE: 
+CREDIT USAGE: 
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: 
+  Year of Birth: 
+  Contact Information:
+----------------------------------------
+
+HARD INQUIRIES (Total: 0):
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 0):
+
+CLOSED ACCOUNTS (Total: 0):
+----------------------------------------
+
+WHAT'S CHANGED (Total: 0):
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 13:00:18 ***
+********************************************************************************
+
+CREDIT SCORE: 
+CREDIT USAGE: 
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: 
+  Year of Birth: 
+  Contact Information:
+----------------------------------------
+
+HARD INQUIRIES (Total: 0):
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 0):
+
+CLOSED ACCOUNTS (Total: 0):
+----------------------------------------
+
+WHAT'S CHANGED (Total: 0):
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 13:05:29 ***
+********************************************************************************
+
+CREDIT SCORE: 
+CREDIT USAGE: 
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: 
+  Year of Birth: 
+  Contact Information:
+----------------------------------------
+
+HARD INQUIRIES (Total: 0):
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 0):
+
+CLOSED ACCOUNTS (Total: 0):
+----------------------------------------
+
+WHAT'S CHANGED (Total: 0):
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 13:08:45 ***
+********************************************************************************
+
+CREDIT SCORE: 684
+CREDIT USAGE: 42%
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: N/A
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 13:13:58 ***
+********************************************************************************
+
+CREDIT SCORE: 684
+CREDIT USAGE: 42%
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: 1992
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 13:21:29 ***
+********************************************************************************
+
+CREDIT SCORE: 684
+CREDIT USAGE: 42%
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: 1992
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 13:27:38 ***
+********************************************************************************
+
+CREDIT SCORE: 684
+CREDIT USAGE: 42%
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: 1992
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 13:37:47 ***
+********************************************************************************
+
+CREDIT SCORE: 684
+CREDIT USAGE: 42%
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: 1992
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+
+
+********************************************************************************
+*** EXTRACTION SESSION: 2026-03-20 13:52:16 ***
+********************************************************************************
+
+CREDIT SCORE: 684
+CREDIT USAGE: 42%
+----------------------------------------
+
+PERSONAL INFORMATION:
+  Name: ISAIAH  SCRETCHING
+  Year of Birth: 1992
+  Contact Information:
+    - FULL ADDRESS: 13 E 3RD ST BLOOMSBURG, PA 17815-1814
+    - FULL ADDRESS: 256 BEECH ST POTTSTOWN, PA 19464-5557
+----------------------------------------
+
+HARD INQUIRIES (Total: 7):
+  - Company: CREDIT ONE BANK NA | Date: Mar 13, 2026
+  - Company: SEEN FINANCE/CCB | Date: Mar 01, 2026
+  - Company: You don't have any tradelines added to Experian Boost®yet. Connect an account to get started. | Date: 
+  - Company: SEEN FINANCE/CCB | Date: Nov 30, 2025
+  - Company: CREDIT ONE BANK NA | Date: Oct 1, 2025
+  - Company: FINGERHUT/WEBBANK | Date: Feb 19, 2025
+  - Company: DT CREDIT | Date: Jan 24, 2025
+----------------------------------------
+
+COLLECTIONS (Total: 0):
+----------------------------------------
+
+OPEN ACCOUNTS (Total: 2):
+  - Account: CREDIT ONE BANK NA
+    Status:  | Balance: $275 | Late: 
+  - Account: SEEN FINANCE/CCB
+    Status:  | Balance: $0 | Late: 
+
+CLOSED ACCOUNTS (Total: 9):
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+  - Account: Unknown (Closed)
+    Status: Closed | Balance: N/A | Late: N/A
+----------------------------------------
+
+WHAT'S CHANGED (Total: 6):
+  - Heading: What is a credit report?
+    Description: 
+  - Heading: What is included in a credit report?
+    Description: 
+  - Heading: What is not included in a credit report?
+    Description: 
+  - Heading: Where does the information in your credit reports come from?
+    Description: 
+  - Heading: Will checking your credit reports hurt your credit score?
+    Description: 
+  - Heading: When is your Experian credit report updated?
+    Description: 
+
+********************************************************************************
+

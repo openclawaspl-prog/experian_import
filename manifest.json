@@ -1,0 +1,17 @@
+﻿{
+  "manifest_version": 3,
+  "name": "Experian Automation",
+  "version": "2.0",
+  "permissions": ["activeTab","scripting","storage","tabs"],
+  "host_permissions": [
+    "https://usa.experian.com/*",
+    "https://portal.canadacreditrepairs.ca/*"
+  ],
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://usa.experian.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
